@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "craftertweaks",
+  "version": "1.0.0+${mc}",
+  "name": "Crafter Tweaks",
+  "description": "Schnelles Klicken per Ziehen im Crafter.",
+  "environment": "client",
+  "mixins": ["craftertweaks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "${mc}",
+    "java": ">=21"
+  }
+}
