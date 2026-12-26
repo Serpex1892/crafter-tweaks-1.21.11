@@ -18,6 +18,5 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view v1.1.0 || gh release create v1.1.0 --title "Twitch Giveaway 1.1.0" --notes "Fabric, 1.21.11"
+          gh release view v1.1.0 || gh release create v1.1.0 --title "Crafter Tweaks 1.1.0" --notes "Fabric, 1.21.11"
           gh release upload v1.1.0 build/libs/*+1.21.11.jar --clobber
- 
